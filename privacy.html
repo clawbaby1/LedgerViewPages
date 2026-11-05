@@ -61,7 +61,7 @@
 <body>
   <main>
     <h1>LedgerView Privacy Policy</h1>
-    <p class="date">Effective date: May 11, 2026</p>
+    <p class="date">Effective date: November 5, 2026</p>
 
     <p>LedgerView is designed as a local-first personal finance app. The app stores financial data on your device and avoids proprietary server-side account aggregation.</p>
 
@@ -70,6 +70,13 @@
 
     <h2>Where Data Is Stored</h2>
     <p>LedgerView stores app data locally on your device. If you enable Apple CloudKit sync, encrypted sync payloads may be stored in your private iCloud database so your own devices can access the data.</p>
+
+    <h2>Optional AI Assistant</h2>
+    <p>AI is optional and starts Off. You can choose Apple On-Device on supported devices or OpenAI using your own API key. Apple On-Device analysis runs locally, with no automatic fallback to OpenAI.</p>
+    <p>If you choose OpenAI, LedgerView shows the selected financial snapshot and asks you to confirm before sharing it. This may include selected account names and types, balances, holdings, prices, valuation dates and sources, computed totals, selected transaction details (including merchants, amounts, dates, and categories), data-quality warnings, and your question. Follow-up questions use the active conversation. Reconnecting requires a new review before the captured snapshot and earlier messages are sent again.</p>
+    <p>OpenAI processes these requests using your API account. LedgerView requests disabled response storage (<code>store: false</code>); this does not override applicable OpenAI retention policies or your account settings. See <a href="https://developers.openai.com/api/docs/guides/your-data">OpenAI's API data controls</a> and <a href="https://openai.com/policies/privacy-policy/">privacy policy</a>. LedgerView does not operate a server that receives your AI requests.</p>
+    <p>Chat messages are held in app memory rather than saved in the financial database or synced as chat history. New Chat clears that in-app conversation. Clearing the local chat does not delete any data retained by OpenAI under its policies.</p>
+    <p>API keys are kept in Keychain. If you explicitly enable companion-key sharing, the key can sync through iCloud Keychain to LedgerView on your other devices using the same Apple Account with app lock enabled. Keys are not included in CloudKit financial snapshots.</p>
 
     <h2>No Bank Aggregation</h2>
     <p>LedgerView does not ask for bank usernames or passwords and does not connect to third-party bank aggregation services in this build.</p>
